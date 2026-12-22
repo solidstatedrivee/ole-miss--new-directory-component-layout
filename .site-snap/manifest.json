@@ -1,0 +1,534 @@
+{
+  "tool": "site-snap",
+  "pages": [
+    {
+      "url": "https://olemiss.edu/marcomm/staff/",
+      "requested": "https://olemiss.edu/marcomm/staff/",
+      "fullyLoaded": true,
+      "capturedAt": "2026-12-22T17:17:32.156Z",
+      "file": "olemiss.edu/marcomm/staff/index.html"
+    }
+  ],
+  "files": {
+    "https://api.meritpages.com/merit.js": "api.meritpages.com/merit.js",
+    "https://api.meritpages.com/sdk.js?t=1797959829777": "api.meritpages.com/sdk.js",
+    "https://cdn.bc0a.com/autopilot/f00000000246364/autopilot_sdk.js": "cdn.bc0a.com/autopilot/f00000000246364/autopilot_sdk.js",
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css": "cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js": "cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js",
+    "https://code.jquery.com/jquery-3.6.0.min.js": "code.jquery.com/jquery-3.6.0.min.js",
+    "https://consents-cf.bc0a.com/consentbar/corejs/becookiebar.js": "consents-cf.bc0a.com/consentbar/corejs/becookiebar.js",
+    "https://cse.google.com/cse.js?cx=009456705617115137650:3dblej_ayl8": "cse.google.com/cse.js",
+    "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap": "fonts.googleapis.com/css2.css",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYDYAKRjdNS7Iw.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYDYAKRjdNS7Iw.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYTYAKRjdNQ.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYTYAKRjdNQ.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYfYAKRjdNS7Iw.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYfYAKRjdNS7Iw.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYnYAKRjdNS7Iw.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYnYAKRjdNS7Iw.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYrYAKRjdNS7Iw.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYrYAKRjdNS7Iw.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYvYAKRjdNS7Iw.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYvYAKRjdNS7Iw.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxQKYbSB4ZhRNU.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxQKYbSB4ZhRNU.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxRKYbSB4ZhRNU.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxRKYbSB4ZhRNU.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxTKYbSB4ZhRNU.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxTKYbSB4ZhRNU.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxaKYbSB4ZhRNU.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxaKYbSB4ZhRNU.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxdKYbSB4ZhRNU.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxdKYbSB4ZhRNU.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYbSB4Zh.woff2": "fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYbSB4Zh.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi20-SI0q1vjitOh.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi20-SI0q1vjitOh.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi20-SI5q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi20-SI5q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi20-SI6q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi20-SI6q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi20-SI7q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi20-SI7q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi20-SIwq1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi20-SIwq1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_iI0q1vjitOh.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_iI0q1vjitOh.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_iI5q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_iI5q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_iI6q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_iI6q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_iI7q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_iI7q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_iIwq1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_iIwq1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3A_yI0q1vjitOh.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3A_yI0q1vjitOh.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3A_yI5q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3A_yI5q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3A_yI6q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3A_yI6q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3A_yI7q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3A_yI7q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3A_yIwq1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3A_yIwq1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3Q-iI0q1vjitOh.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3Q-iI0q1vjitOh.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3Q-iI5q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3Q-iI5q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3Q-iI6q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3Q-iI6q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3Q-iI7q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3Q-iI7q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3Q-iIwq1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3Q-iIwq1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CI0q1vjitOh.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CI0q1vjitOh.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CI5q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CI5q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CI6q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CI6q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CI7q1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CI7q1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CIwq1vjitOh3oc.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CIwq1vjitOh3oc.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTi186zETjnTLgNuZ5w.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTi186zETjnTLgNuZ5w.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTi186zUTjnTLgNs.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTi186zUTjnTLgNs.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTi186zgTjnTLgNuZ5w.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTi186zgTjnTLgNuZ5w.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTi186zoTjnTLgNuZ5w.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTi186zoTjnTLgNuZ5w.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTi186zsTjnTLgNuZ5w.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTi186zsTjnTLgNuZ5w.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa6zETjnTLgNuZ5w.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa6zETjnTLgNuZ5w.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa6zUTjnTLgNs.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa6zUTjnTLgNs.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa6zgTjnTLgNuZ5w.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa6zgTjnTLgNuZ5w.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa6zoTjnTLgNuZ5w.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa6zoTjnTLgNuZ5w.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa6zsTjnTLgNuZ5w.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa6zsTjnTLgNuZ5w.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUQ2zcZiVbJsNo.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUQ2zcZiVbJsNo.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUR2zcZiVbJsNo.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUR2zcZiVbJsNo.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUS2zcZiVbJsNo.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUS2zcZiVbJsNo.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUb2zcZiVbJsNo.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUb2zcZiVbJsNo.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUf2zcZiVbJ.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUf2zcZiVbJ.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4-o3m13pjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4-o3m13pjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4-o3m1TpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4-o3m1TpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4-o3m1bpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4-o3m1bpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4-o3m1fpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4-o3m1fpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4-o3m1npjfGj7oY.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4-o3m1npjfGj7oY.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442m13pjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442m13pjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442m1TpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442m1TpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442m1bpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442m1bpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442m1fpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442m1fpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442m1npjfGj7oY.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442m1npjfGj7oY.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa454xm13pjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa454xm13pjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa454xm1TpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa454xm1TpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa454xm1bpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa454xm1bpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa454xm1fpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa454xm1fpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa454xm1npjfGj7oY.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa454xm1npjfGj7oY.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa48Ywm13pjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa48Ywm13pjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa48Ywm1TpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa48Ywm1TpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa48Ywm1bpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa48Ywm1bpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa48Ywm1fpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa48Ywm1fpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa48Ywm1npjfGj7oY.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa48Ywm1npjfGj7oY.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4_oym13pjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4_oym13pjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4_oym1TpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4_oym1TpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4_oym1bpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4_oym1bpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4_oym1fpjfGj7oaMBg.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4_oym1fpjfGj7oaMBg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4_oym1npjfGj7oY.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4_oym1npjfGj7oY.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizHREVNn1dOx-zrZ2X3pZvkTiUa41Yjg37Motmp5r61.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizHREVNn1dOx-zrZ2X3pZvkTiUa41Yjg37Motmp5r61.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizHREVNn1dOx-zrZ2X3pZvkTiUa41YjgX7Motmp5r61.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizHREVNn1dOx-zrZ2X3pZvkTiUa41YjgX7Motmp5r61.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizHREVNn1dOx-zrZ2X3pZvkTiUa41Yjgn7Motmp5r61.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizHREVNn1dOx-zrZ2X3pZvkTiUa41Yjgn7Motmp5r61.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizHREVNn1dOx-zrZ2X3pZvkTiUa41YjiH7Motmp5r61.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizHREVNn1dOx-zrZ2X3pZvkTiUa41YjiH7Motmp5r61.woff2",
+    "https://fonts.gstatic.com/s/ibmplexserif/v20/jizHREVNn1dOx-zrZ2X3pZvkTiUa41YjjH7Motmp5g.woff2": "fonts.gstatic.com/s/ibmplexserif/v20/jizHREVNn1dOx-zrZ2X3pZvkTiUa41YjjH7Motmp5g.woff2",
+    "https://hello.myfonts.net/count/481bf3": "hello.myfonts.net/count/481bf3.css",
+    "https://ixfd2-api.bc0a.com/api/ixf/1.0.0/get_capsule/f00000000246364/02048041434?client=js_sdk&client_version=1.5.36": "ixfd2-api.bc0a.com/api/ixf/1.0.0/get_capsule/f00000000246364/02048041434.json",
+    "https://olemiss.edu/assets/css/blog.css": "olemiss.edu/assets/css/blog.css",
+    "https://olemiss.edu/assets/css/media-gallery.css": "olemiss.edu/assets/css/media-gallery.css",
+    "https://olemiss.edu/assets/css/subsite.css": "olemiss.edu/assets/css/subsite.css",
+    "https://olemiss.edu/assets/css/theme.css": "olemiss.edu/assets/css/theme.css",
+    "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/css/all.css": "olemiss.edu/assets/fontawesome-pro-6.5.1-web/css/all.css",
+    "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-brands-400.woff2": "olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-brands-400.woff2",
+    "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-light-300.woff2": "olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-light-300.woff2",
+    "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-regular-400.woff2": "olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-regular-400.woff2",
+    "https://olemiss.edu/assets/fonts/Matrole/font.woff2": "olemiss.edu/assets/fonts/Matrole/font.woff2",
+    "https://olemiss.edu/assets/images/new-lockup.webp": "olemiss.edu/assets/images/new-lockup.webp",
+    "https://olemiss.edu/assets/img/cheerleading-endzone.jpg": "olemiss.edu/assets/img/cheerleading-endzone.jpg",
+    "https://olemiss.edu/assets/js/dist/app.css": "olemiss.edu/assets/js/dist/app.css",
+    "https://olemiss.edu/assets/js/dist/app.js": "olemiss.edu/assets/js/dist/app.js",
+    "https://olemiss.edu/assets/js/dist/jquery.nanogallery2.js": "olemiss.edu/assets/js/dist/jquery.nanogallery2.js",
+    "https://olemiss.edu/assets/js/dist/modernizr.js": "olemiss.edu/assets/js/dist/modernizr.js",
+    "https://olemiss.edu/assets/news-redesign/css/hh-custom.css": "olemiss.edu/assets/news-redesign/css/hh-custom.css",
+    "https://olemiss.edu/assets/news-redesign/js/news-redesign-um-site.js": "olemiss.edu/assets/news-redesign/js/news-redesign-um-site.js",
+    "https://olemiss.edu/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js": "olemiss.edu/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+    "https://olemiss.edu/marcomm/staff/": "olemiss.edu/marcomm/staff/index.html",
+    "https://p.typekit.net/p.css?s=1&k=rmt3wly&ht=tk&f=28965.28966.28971.28977.28982.28986.28991.28992.28993.39878.39879.39880.39881.39882.39883.39884.39885.39886.39887.39888.39889.39890.39891.39892.39893.39910.39911.39912.39913.39914.39915.39916.39917.39918.39919.39920.39921.39922.39923.39924.39925&a=115993202&app=typekit&e=css": "p.typekit.net/p.css",
+    "https://s3.amazonaws.com/assets-meritpages-com/cleanslate.css": "s3.amazonaws.com/assets-meritpages-com/cleanslate.css",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00000239&t=2_1797905139388": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@ab779ac8.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00000948&t=2_1797905140696": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@c9b8c790.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00001122&t=2_1797905142948": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@c3a341fe.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00001363&t=2_1797905140036": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@faf17b84.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00005480&t=2_1797905139710": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@040fb8b0.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00005480&t=2_1797905139928": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@1db0e1d9.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00006432&t=2_1797905142416": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@7358a525.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00006954&t=2_1797905141128": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@22a7eb23.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00008847&t=2_1797905141987": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@7d990158.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00008948&t=2_1797905140145": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@313942c2.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00014923&t=2_1797905139496": "secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00017228&t=2_1797905141014": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@e2915ebe.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00021026&t=2_1797905140587": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@7816ce3f.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00021951&t=2_1797905139601": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@51052e43.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00021951&t=2_1797905142308": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@77f5210a.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00022019&t=2_1797905139818": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@ffbc2532.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00022019&t=2_1797905141881": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@0102941f.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00022898&t=2_1797905142202": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@4c78596d.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00027111&t=2_1797905141565": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@d7184deb.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00027440&t=2_1797905141236": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@8a461fd8.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00031094&t=2_1797905140906": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@f070204f.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00033695&t=2_1797905142738": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@f1fc3e4e.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00033774&t=2_1797905140801": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@4bb3c73b.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00033774&t=2_1797905143266": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@a6a177f6.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00046381&t=2_1797905141667": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@3917053b.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00050328&t=2_1797905142095": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@5bc4d023.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00050978&t=2_1797905143482": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@dd8d7b52.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00051607&t=2_1797905141453": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@38090d9d.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00052327&t=2_1797905141344": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@fc66998f.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00052740&t=2_1797905143373": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@072a9920.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00053166&t=2_1797905142629": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@c1b0ad09.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00054322&t=2_1797905143057": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@6ea8ab94.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00054781&t=2_1797905141776": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@815dcb08.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00056524&t=2_1797905140478": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@213ce1b4.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00058604&t=2_1797905143160": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@51f5e8e6.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00059470&t=2_1797905142525": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@56c87afe.jsp",
+    "https://secure22.olemiss.edu/myprofile/ShowProfilePhoto.jsp?perno=00501663&t=2_1797905142839": "secure22.olemiss.edu/myprofile/ShowProfilePhoto@ae97a447.jsp",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": "static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092.js",
+    "https://use.typekit.net/af/0626f2/000000000000000077359441/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3": "use.typekit.net/af/0626f2/000000000000000077359441/30/a",
+    "https://use.typekit.net/af/0626f2/000000000000000077359441/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3": "use.typekit.net/af/0626f2/000000000000000077359441/30/d.woff",
+    "https://use.typekit.net/af/0626f2/000000000000000077359441/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3": "use.typekit.net/af/0626f2/000000000000000077359441/30/l.woff2",
+    "https://use.typekit.net/af/15c371/00000000000000007735944f/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i5&v=3": "use.typekit.net/af/15c371/00000000000000007735944f/30/a",
+    "https://use.typekit.net/af/15c371/00000000000000007735944f/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i5&v=3": "use.typekit.net/af/15c371/00000000000000007735944f/30/d.woff",
+    "https://use.typekit.net/af/15c371/00000000000000007735944f/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i5&v=3": "use.typekit.net/af/15c371/00000000000000007735944f/30/l.woff2",
+    "https://use.typekit.net/af/1d76ab/00000000000000007735b21c/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3": "use.typekit.net/af/1d76ab/00000000000000007735b21c/30/a",
+    "https://use.typekit.net/af/1d76ab/00000000000000007735b21c/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3": "use.typekit.net/af/1d76ab/00000000000000007735b21c/30/d.woff",
+    "https://use.typekit.net/af/1d76ab/00000000000000007735b21c/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3": "use.typekit.net/af/1d76ab/00000000000000007735b21c/30/l.woff2",
+    "https://use.typekit.net/af/275a7d/00000000000000007735b220/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3": "use.typekit.net/af/275a7d/00000000000000007735b220/30/a",
+    "https://use.typekit.net/af/275a7d/00000000000000007735b220/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3": "use.typekit.net/af/275a7d/00000000000000007735b220/30/d.woff",
+    "https://use.typekit.net/af/275a7d/00000000000000007735b220/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3": "use.typekit.net/af/275a7d/00000000000000007735b220/30/l.woff2",
+    "https://use.typekit.net/af/2c6c03/000000000000000077359463/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3": "use.typekit.net/af/2c6c03/000000000000000077359463/30/a",
+    "https://use.typekit.net/af/2c6c03/000000000000000077359463/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3": "use.typekit.net/af/2c6c03/000000000000000077359463/30/d.woff",
+    "https://use.typekit.net/af/2c6c03/000000000000000077359463/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3": "use.typekit.net/af/2c6c03/000000000000000077359463/30/l.woff2",
+    "https://use.typekit.net/af/2e3bab/000000000000000077359415/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i2&v=3": "use.typekit.net/af/2e3bab/000000000000000077359415/30/a",
+    "https://use.typekit.net/af/2e3bab/000000000000000077359415/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i2&v=3": "use.typekit.net/af/2e3bab/000000000000000077359415/30/d.woff",
+    "https://use.typekit.net/af/2e3bab/000000000000000077359415/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i2&v=3": "use.typekit.net/af/2e3bab/000000000000000077359415/30/l.woff2",
+    "https://use.typekit.net/af/3046cd/00000000000000007735b224/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3": "use.typekit.net/af/3046cd/00000000000000007735b224/30/a",
+    "https://use.typekit.net/af/3046cd/00000000000000007735b224/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3": "use.typekit.net/af/3046cd/00000000000000007735b224/30/d.woff",
+    "https://use.typekit.net/af/3046cd/00000000000000007735b224/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3": "use.typekit.net/af/3046cd/00000000000000007735b224/30/l.woff2",
+    "https://use.typekit.net/af/34f4cb/000000000000000077359453/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n5&v=3": "use.typekit.net/af/34f4cb/000000000000000077359453/30/a",
+    "https://use.typekit.net/af/34f4cb/000000000000000077359453/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n5&v=3": "use.typekit.net/af/34f4cb/000000000000000077359453/30/d.woff",
+    "https://use.typekit.net/af/34f4cb/000000000000000077359453/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n5&v=3": "use.typekit.net/af/34f4cb/000000000000000077359453/30/l.woff2",
+    "https://use.typekit.net/af/388e56/00000000000000007735945c/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n6&v=3": "use.typekit.net/af/388e56/00000000000000007735945c/30/a",
+    "https://use.typekit.net/af/388e56/00000000000000007735945c/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n6&v=3": "use.typekit.net/af/388e56/00000000000000007735945c/30/d.woff",
+    "https://use.typekit.net/af/388e56/00000000000000007735945c/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n6&v=3": "use.typekit.net/af/388e56/00000000000000007735945c/30/l.woff2",
+    "https://use.typekit.net/af/3a0b27/00000000000000007735b219/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3": "use.typekit.net/af/3a0b27/00000000000000007735b219/30/a",
+    "https://use.typekit.net/af/3a0b27/00000000000000007735b219/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3": "use.typekit.net/af/3a0b27/00000000000000007735b219/30/d.woff",
+    "https://use.typekit.net/af/3a0b27/00000000000000007735b219/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3": "use.typekit.net/af/3a0b27/00000000000000007735b219/30/l.woff2",
+    "https://use.typekit.net/af/3e72b6/00000000000000007735b21e/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3": "use.typekit.net/af/3e72b6/00000000000000007735b21e/30/a",
+    "https://use.typekit.net/af/3e72b6/00000000000000007735b21e/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3": "use.typekit.net/af/3e72b6/00000000000000007735b21e/30/d.woff",
+    "https://use.typekit.net/af/3e72b6/00000000000000007735b21e/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3": "use.typekit.net/af/3e72b6/00000000000000007735b21e/30/l.woff2",
+    "https://use.typekit.net/af/412647/00000000000000007735946d/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n8&v=3": "use.typekit.net/af/412647/00000000000000007735946d/30/a",
+    "https://use.typekit.net/af/412647/00000000000000007735946d/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n8&v=3": "use.typekit.net/af/412647/00000000000000007735946d/30/d.woff",
+    "https://use.typekit.net/af/412647/00000000000000007735946d/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n8&v=3": "use.typekit.net/af/412647/00000000000000007735946d/30/l.woff2",
+    "https://use.typekit.net/af/49940c/000000000000000077359461/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i6&v=3": "use.typekit.net/af/49940c/000000000000000077359461/30/a",
+    "https://use.typekit.net/af/49940c/000000000000000077359461/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i6&v=3": "use.typekit.net/af/49940c/000000000000000077359461/30/d.woff",
+    "https://use.typekit.net/af/49940c/000000000000000077359461/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i6&v=3": "use.typekit.net/af/49940c/000000000000000077359461/30/l.woff2",
+    "https://use.typekit.net/af/5315de/00000000000000007735940b/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i1&v=3": "use.typekit.net/af/5315de/00000000000000007735940b/30/a",
+    "https://use.typekit.net/af/5315de/00000000000000007735940b/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i1&v=3": "use.typekit.net/af/5315de/00000000000000007735940b/30/d.woff",
+    "https://use.typekit.net/af/5315de/00000000000000007735940b/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i1&v=3": "use.typekit.net/af/5315de/00000000000000007735940b/30/l.woff2",
+    "https://use.typekit.net/af/53fac9/00000000000000007735946b/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3": "use.typekit.net/af/53fac9/00000000000000007735946b/30/a",
+    "https://use.typekit.net/af/53fac9/00000000000000007735946b/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3": "use.typekit.net/af/53fac9/00000000000000007735946b/30/d.woff",
+    "https://use.typekit.net/af/53fac9/00000000000000007735946b/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3": "use.typekit.net/af/53fac9/00000000000000007735946b/30/l.woff2",
+    "https://use.typekit.net/af/574117/00000000000000007735b222/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3": "use.typekit.net/af/574117/00000000000000007735b222/30/a",
+    "https://use.typekit.net/af/574117/00000000000000007735b222/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3": "use.typekit.net/af/574117/00000000000000007735b222/30/d.woff",
+    "https://use.typekit.net/af/574117/00000000000000007735b222/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3": "use.typekit.net/af/574117/00000000000000007735b222/30/l.woff2",
+    "https://use.typekit.net/af/5c71d0/000000000000000077359430/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i3&v=3": "use.typekit.net/af/5c71d0/000000000000000077359430/30/a",
+    "https://use.typekit.net/af/5c71d0/000000000000000077359430/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i3&v=3": "use.typekit.net/af/5c71d0/000000000000000077359430/30/d.woff",
+    "https://use.typekit.net/af/5c71d0/000000000000000077359430/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i3&v=3": "use.typekit.net/af/5c71d0/000000000000000077359430/30/l.woff2",
+    "https://use.typekit.net/af/6eb20e/000000000000000077359422/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3": "use.typekit.net/af/6eb20e/000000000000000077359422/30/a",
+    "https://use.typekit.net/af/6eb20e/000000000000000077359422/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3": "use.typekit.net/af/6eb20e/000000000000000077359422/30/d.woff",
+    "https://use.typekit.net/af/6eb20e/000000000000000077359422/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3": "use.typekit.net/af/6eb20e/000000000000000077359422/30/l.woff2",
+    "https://use.typekit.net/af/810879/000000000000000077359444/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n4&v=3": "use.typekit.net/af/810879/000000000000000077359444/30/a",
+    "https://use.typekit.net/af/810879/000000000000000077359444/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n4&v=3": "use.typekit.net/af/810879/000000000000000077359444/30/d.woff",
+    "https://use.typekit.net/af/810879/000000000000000077359444/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n4&v=3": "use.typekit.net/af/810879/000000000000000077359444/30/l.woff2",
+    "https://use.typekit.net/af/825eac/00000000000000007735941a/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i3&v=3": "use.typekit.net/af/825eac/00000000000000007735941a/30/a",
+    "https://use.typekit.net/af/825eac/00000000000000007735941a/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i3&v=3": "use.typekit.net/af/825eac/00000000000000007735941a/30/d.woff",
+    "https://use.typekit.net/af/825eac/00000000000000007735941a/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i3&v=3": "use.typekit.net/af/825eac/00000000000000007735941a/30/l.woff2",
+    "https://use.typekit.net/af/88e7b0/00000000000000007735941d/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n2&v=3": "use.typekit.net/af/88e7b0/00000000000000007735941d/30/a",
+    "https://use.typekit.net/af/88e7b0/00000000000000007735941d/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n2&v=3": "use.typekit.net/af/88e7b0/00000000000000007735941d/30/d.woff",
+    "https://use.typekit.net/af/88e7b0/00000000000000007735941d/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n2&v=3": "use.typekit.net/af/88e7b0/00000000000000007735941d/30/l.woff2",
+    "https://use.typekit.net/af/89996a/000000000000000077359445/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3": "use.typekit.net/af/89996a/000000000000000077359445/30/a",
+    "https://use.typekit.net/af/89996a/000000000000000077359445/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3": "use.typekit.net/af/89996a/000000000000000077359445/30/d.woff",
+    "https://use.typekit.net/af/89996a/000000000000000077359445/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3": "use.typekit.net/af/89996a/000000000000000077359445/30/l.woff2",
+    "https://use.typekit.net/af/8a0f0c/00000000000000007735b226/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n9&v=3": "use.typekit.net/af/8a0f0c/00000000000000007735b226/30/a",
+    "https://use.typekit.net/af/8a0f0c/00000000000000007735b226/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n9&v=3": "use.typekit.net/af/8a0f0c/00000000000000007735b226/30/d.woff",
+    "https://use.typekit.net/af/8a0f0c/00000000000000007735b226/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n9&v=3": "use.typekit.net/af/8a0f0c/00000000000000007735b226/30/l.woff2",
+    "https://use.typekit.net/af/8fb82c/00000000000000007735b216/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n2&v=3": "use.typekit.net/af/8fb82c/00000000000000007735b216/30/a",
+    "https://use.typekit.net/af/8fb82c/00000000000000007735b216/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n2&v=3": "use.typekit.net/af/8fb82c/00000000000000007735b216/30/d.woff",
+    "https://use.typekit.net/af/8fb82c/00000000000000007735b216/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n2&v=3": "use.typekit.net/af/8fb82c/00000000000000007735b216/30/l.woff2",
+    "https://use.typekit.net/af/9e8741/000000000000000077359469/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n7&v=3": "use.typekit.net/af/9e8741/000000000000000077359469/30/a",
+    "https://use.typekit.net/af/9e8741/000000000000000077359469/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n7&v=3": "use.typekit.net/af/9e8741/000000000000000077359469/30/d.woff",
+    "https://use.typekit.net/af/9e8741/000000000000000077359469/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n7&v=3": "use.typekit.net/af/9e8741/000000000000000077359469/30/l.woff2",
+    "https://use.typekit.net/af/a94bcf/00000000000000007735946c/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i8&v=3": "use.typekit.net/af/a94bcf/00000000000000007735946c/30/a",
+    "https://use.typekit.net/af/a94bcf/00000000000000007735946c/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i8&v=3": "use.typekit.net/af/a94bcf/00000000000000007735946c/30/d.woff",
+    "https://use.typekit.net/af/a94bcf/00000000000000007735946c/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i8&v=3": "use.typekit.net/af/a94bcf/00000000000000007735946c/30/l.woff2",
+    "https://use.typekit.net/af/b2645b/000000000000000077359432/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i2&v=3": "use.typekit.net/af/b2645b/000000000000000077359432/30/a",
+    "https://use.typekit.net/af/b2645b/000000000000000077359432/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i2&v=3": "use.typekit.net/af/b2645b/000000000000000077359432/30/d.woff",
+    "https://use.typekit.net/af/b2645b/000000000000000077359432/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i2&v=3": "use.typekit.net/af/b2645b/000000000000000077359432/30/l.woff2",
+    "https://use.typekit.net/af/b8a1b4/000000000000000077359467/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i8&v=3": "use.typekit.net/af/b8a1b4/000000000000000077359467/30/a",
+    "https://use.typekit.net/af/b8a1b4/000000000000000077359467/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i8&v=3": "use.typekit.net/af/b8a1b4/000000000000000077359467/30/d.woff",
+    "https://use.typekit.net/af/b8a1b4/000000000000000077359467/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i8&v=3": "use.typekit.net/af/b8a1b4/000000000000000077359467/30/l.woff2",
+    "https://use.typekit.net/af/c1a3ef/00000000000000007735944b/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3": "use.typekit.net/af/c1a3ef/00000000000000007735944b/30/a",
+    "https://use.typekit.net/af/c1a3ef/00000000000000007735944b/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3": "use.typekit.net/af/c1a3ef/00000000000000007735944b/30/d.woff",
+    "https://use.typekit.net/af/c1a3ef/00000000000000007735944b/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3": "use.typekit.net/af/c1a3ef/00000000000000007735944b/30/l.woff2",
+    "https://use.typekit.net/af/c564d6/000000000000000077359409/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n1&v=3": "use.typekit.net/af/c564d6/000000000000000077359409/30/a",
+    "https://use.typekit.net/af/c564d6/000000000000000077359409/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n1&v=3": "use.typekit.net/af/c564d6/000000000000000077359409/30/d.woff",
+    "https://use.typekit.net/af/c564d6/000000000000000077359409/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n1&v=3": "use.typekit.net/af/c564d6/000000000000000077359409/30/l.woff2",
+    "https://use.typekit.net/af/c7d058/00000000000000007735b212/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n1&v=3": "use.typekit.net/af/c7d058/00000000000000007735b212/30/a",
+    "https://use.typekit.net/af/c7d058/00000000000000007735b212/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n1&v=3": "use.typekit.net/af/c7d058/00000000000000007735b212/30/d.woff",
+    "https://use.typekit.net/af/c7d058/00000000000000007735b212/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n1&v=3": "use.typekit.net/af/c7d058/00000000000000007735b212/30/l.woff2",
+    "https://use.typekit.net/af/ca8844/000000000000000077359457/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i5&v=3": "use.typekit.net/af/ca8844/000000000000000077359457/30/a",
+    "https://use.typekit.net/af/ca8844/000000000000000077359457/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i5&v=3": "use.typekit.net/af/ca8844/000000000000000077359457/30/d.woff",
+    "https://use.typekit.net/af/ca8844/000000000000000077359457/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i5&v=3": "use.typekit.net/af/ca8844/000000000000000077359457/30/l.woff2",
+    "https://use.typekit.net/af/cc7214/000000000000000077359410/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n2&v=3": "use.typekit.net/af/cc7214/000000000000000077359410/30/a",
+    "https://use.typekit.net/af/cc7214/000000000000000077359410/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n2&v=3": "use.typekit.net/af/cc7214/000000000000000077359410/30/d.woff",
+    "https://use.typekit.net/af/cc7214/000000000000000077359410/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n2&v=3": "use.typekit.net/af/cc7214/000000000000000077359410/30/l.woff2",
+    "https://use.typekit.net/af/ceaf97/000000000000000077359418/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n1&v=3": "use.typekit.net/af/ceaf97/000000000000000077359418/30/a",
+    "https://use.typekit.net/af/ceaf97/000000000000000077359418/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n1&v=3": "use.typekit.net/af/ceaf97/000000000000000077359418/30/d.woff",
+    "https://use.typekit.net/af/ceaf97/000000000000000077359418/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n1&v=3": "use.typekit.net/af/ceaf97/000000000000000077359418/30/l.woff2",
+    "https://use.typekit.net/af/e088e1/00000000000000007735941e/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n3&v=3": "use.typekit.net/af/e088e1/00000000000000007735941e/30/a",
+    "https://use.typekit.net/af/e088e1/00000000000000007735941e/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n3&v=3": "use.typekit.net/af/e088e1/00000000000000007735941e/30/d.woff",
+    "https://use.typekit.net/af/e088e1/00000000000000007735941e/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=n3&v=3": "use.typekit.net/af/e088e1/00000000000000007735941e/30/l.woff2",
+    "https://use.typekit.net/af/e8cd6e/00000000000000007735945f/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3": "use.typekit.net/af/e8cd6e/00000000000000007735945f/30/a",
+    "https://use.typekit.net/af/e8cd6e/00000000000000007735945f/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3": "use.typekit.net/af/e8cd6e/00000000000000007735945f/30/d.woff",
+    "https://use.typekit.net/af/e8cd6e/00000000000000007735945f/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3": "use.typekit.net/af/e8cd6e/00000000000000007735945f/30/l.woff2",
+    "https://use.typekit.net/af/e9d090/000000000000000077359417/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i1&v=3": "use.typekit.net/af/e9d090/000000000000000077359417/30/a",
+    "https://use.typekit.net/af/e9d090/000000000000000077359417/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i1&v=3": "use.typekit.net/af/e9d090/000000000000000077359417/30/d.woff",
+    "https://use.typekit.net/af/e9d090/000000000000000077359417/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i1&v=3": "use.typekit.net/af/e9d090/000000000000000077359417/30/l.woff2",
+    "https://use.typekit.net/af/f110d6/000000000000000077359459/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i4&v=3": "use.typekit.net/af/f110d6/000000000000000077359459/30/a",
+    "https://use.typekit.net/af/f110d6/000000000000000077359459/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i4&v=3": "use.typekit.net/af/f110d6/000000000000000077359459/30/d.woff",
+    "https://use.typekit.net/af/f110d6/000000000000000077359459/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i4&v=3": "use.typekit.net/af/f110d6/000000000000000077359459/30/l.woff2",
+    "https://use.typekit.net/af/f1c6f0/00000000000000007735945d/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3": "use.typekit.net/af/f1c6f0/00000000000000007735945d/30/a",
+    "https://use.typekit.net/af/f1c6f0/00000000000000007735945d/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3": "use.typekit.net/af/f1c6f0/00000000000000007735945d/30/d.woff",
+    "https://use.typekit.net/af/f1c6f0/00000000000000007735945d/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3": "use.typekit.net/af/f1c6f0/00000000000000007735945d/30/l.woff2",
+    "https://use.typekit.net/af/f9d07a/000000000000000077359464/30/a?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i7&v=3": "use.typekit.net/af/f9d07a/000000000000000077359464/30/a",
+    "https://use.typekit.net/af/f9d07a/000000000000000077359464/30/d?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i7&v=3": "use.typekit.net/af/f9d07a/000000000000000077359464/30/d.woff",
+    "https://use.typekit.net/af/f9d07a/000000000000000077359464/30/l?primer=7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862&fvd=i7&v=3": "use.typekit.net/af/f9d07a/000000000000000077359464/30/l.woff2",
+    "https://use.typekit.net/af/fb80cb/000000000000000077359455/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i6&v=3": "use.typekit.net/af/fb80cb/000000000000000077359455/30/a",
+    "https://use.typekit.net/af/fb80cb/000000000000000077359455/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i6&v=3": "use.typekit.net/af/fb80cb/000000000000000077359455/30/d.woff",
+    "https://use.typekit.net/af/fb80cb/000000000000000077359455/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i6&v=3": "use.typekit.net/af/fb80cb/000000000000000077359455/30/l.woff2",
+    "https://use.typekit.net/rmt3wly.css": "use.typekit.net/rmt3wly.css",
+    "https://www.google.com/cse/static/css/blue_check.gif": "www.google.com/cse/static/css/blue_check.gif",
+    "https://www.google.com/cse/static/css/cse_snippets_stars.png": "www.google.com/cse/static/css/cse_snippets_stars.png",
+    "https://www.google.com/cse/static/css/minus_icons.png": "www.google.com/cse/static/css/minus_icons.png",
+    "https://www.google.com/cse/static/css/plus_icons.png": "www.google.com/cse/static/css/plus_icons.png",
+    "https://www.google.com/cse/static/css/v2/clear-hover.png": "www.google.com/cse/static/css/v2/clear-hover.png",
+    "https://www.google.com/cse/static/css/v2/clear.png": "www.google.com/cse/static/css/v2/clear.png",
+    "https://www.google.com/cse/static/element/d00c695b93ac2324/cse_element__en.js?usqp=CAM%3D": "www.google.com/cse/static/element/d00c695b93ac2324/cse_element__en.js",
+    "https://www.google.com/cse/static/element/d00c695b93ac2324/default_v6+en.css": "www.google.com/cse/static/element/d00c695b93ac2324/default_v6+en.css",
+    "https://www.google.com/cse/static/images/1x/en/branding.png": "www.google.com/cse/static/images/1x/en/branding.png",
+    "https://www.google.com/cse/static/images/action_icons_sprite.gif": "www.google.com/cse/static/images/action_icons_sprite.gif",
+    "https://www.google.com/cse/static/style/look/v6/default.css": "www.google.com/cse/static/style/look/v6/default.css",
+    "https://www.google.com/images/nav_logo114.png": "www.google.com/images/nav_logo114.png"
+  },
+  "aliases": {
+    "https://marvel-b1-cdn.bc0a.com/f00000000246364/olemiss.edu/assets/images/new-lockup.webp": "https://marvel-processor.bc0a.com/snowcloud/v1/api/loadUrl?customer=f00000000246364&url=https://olemiss.edu/assets/images/new-lockup.webp",
+    "https://marvel-processor.bc0a.com/snowcloud/v1/api/loadUrl?customer=f00000000246364&url=https://olemiss.edu/assets/images/new-lockup.webp": "https://olemiss.edu/assets/images/new-lockup.webp"
+  },
+  "lastRun": {
+    "at": "2026-12-22T17:17:41.444Z",
+    "failed": [
+      {
+        "url": "https://clients1.google.com/generate_204",
+        "why": "HTTP 204"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/favicon.ico.orig",
+        "why": "HTTP 403"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/favicon-32x32.png.orig",
+        "why": "HTTP 403"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/favicon-16x16.png.orig",
+        "why": "HTTP 403"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/2026/red_crest_48x48.png",
+        "why": "HTTP 403"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/2026/red_crest_192x192.png",
+        "why": "HTTP 403"
+      },
+      {
+        "url": "https://olemiss.edu/assets/img/logo-sec.svg",
+        "why": "HTTP 403"
+      },
+      {
+        "url": "https://olemiss.edu/assets/img/socks-subsite-bg-sm.jpg",
+        "why": "HTTP 403"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fonts/HandelsonOne/font.woff2",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/css/webFonts/Matrole/font.woff",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web.ttf",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/css/webFonts/HandelsonOne/font.woff",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome/webfonts/fa-regular-400.svg",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome/webfonts/fa-regular-400.woff",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-solid-900.woff2",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome/webfonts/fa-solid-900.woff",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/img/more-in-icon.svg",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/img/socks-subsite-bg-sm.jpg",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome/webfonts/fa-regular-400.eot",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/images/lycium-blue-tint.png",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "http://placehold.it/1800x900",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome/webfonts/fa-brands-400.woff",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/css/font/ngy2_icon_font.woff2?64889571",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-regular-400.ttf",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/img/quotation-mark--yellow.png",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-light-300.ttf",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-solid-900.ttf",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-thin-100.ttf",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/css/font/ngy2_icon_font.woff?64889571",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-thin-100.woff2",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-v4compatibility.woff2",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-duotone-900.ttf",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-duotone-900.woff2",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-v4compatibility.ttf",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/css/nanogallery2_logo.png",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/fontawesome-pro-6.5.1-web/webfonts/fa-brands-400.ttf",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/2026/red_crest_192x192.png",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/2026/apple_touch_icon.png",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/2026/red_crest_48x48.png",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/favicon.ico",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/apple-touch-icon.png.orig",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/favicon.ico.orig",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/img/logo-sec.svg",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/favicon-32x32.png.orig",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      },
+      {
+        "url": "https://olemiss.edu/assets/favicons/favicon-16x16.png.orig",
+        "why": "HTTP 403",
+        "from": "css/html reference"
+      }
+    ],
+    "skippedLarge": [],
+    "keptExisting": [],
+    "removedTrackers": [
+      "noscript tracking iframe",
+      "inline tracking snippet"
+    ]
+  }
+}

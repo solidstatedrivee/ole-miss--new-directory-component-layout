@@ -1,0 +1,306 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * ibm-plex-sans:
+ *   - http://typekit.com/eulas/000000000000000077359417
+ *   - http://typekit.com/eulas/000000000000000077359409
+ *   - http://typekit.com/eulas/000000000000000077359410
+ *   - http://typekit.com/eulas/000000000000000077359432
+ *   - http://typekit.com/eulas/00000000000000007735944b
+ *   - http://typekit.com/eulas/000000000000000077359430
+ *   - http://typekit.com/eulas/000000000000000077359422
+ *   - http://typekit.com/eulas/000000000000000077359445
+ *   - http://typekit.com/eulas/000000000000000077359441
+ *   - http://typekit.com/eulas/00000000000000007735944f
+ *   - http://typekit.com/eulas/000000000000000077359455
+ *   - http://typekit.com/eulas/00000000000000007735945d
+ *   - http://typekit.com/eulas/00000000000000007735945f
+ *   - http://typekit.com/eulas/000000000000000077359463
+ *   - http://typekit.com/eulas/000000000000000077359467
+ *   - http://typekit.com/eulas/00000000000000007735946b
+ * ibm-plex-serif:
+ *   - http://typekit.com/eulas/000000000000000077359418
+ *   - http://typekit.com/eulas/00000000000000007735940b
+ *   - http://typekit.com/eulas/00000000000000007735941d
+ *   - http://typekit.com/eulas/000000000000000077359415
+ *   - http://typekit.com/eulas/00000000000000007735941e
+ *   - http://typekit.com/eulas/00000000000000007735941a
+ *   - http://typekit.com/eulas/000000000000000077359444
+ *   - http://typekit.com/eulas/000000000000000077359459
+ *   - http://typekit.com/eulas/000000000000000077359453
+ *   - http://typekit.com/eulas/000000000000000077359457
+ *   - http://typekit.com/eulas/00000000000000007735945c
+ *   - http://typekit.com/eulas/000000000000000077359461
+ *   - http://typekit.com/eulas/000000000000000077359464
+ *   - http://typekit.com/eulas/000000000000000077359469
+ *   - http://typekit.com/eulas/00000000000000007735946c
+ *   - http://typekit.com/eulas/00000000000000007735946d
+ * termina:
+ *   - http://typekit.com/eulas/00000000000000007735b212
+ *   - http://typekit.com/eulas/00000000000000007735b216
+ *   - http://typekit.com/eulas/00000000000000007735b219
+ *   - http://typekit.com/eulas/00000000000000007735b21c
+ *   - http://typekit.com/eulas/00000000000000007735b21e
+ *   - http://typekit.com/eulas/00000000000000007735b220
+ *   - http://typekit.com/eulas/00000000000000007735b222
+ *   - http://typekit.com/eulas/00000000000000007735b224
+ *   - http://typekit.com/eulas/00000000000000007735b226
+ *
+ * © 2009-2026 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2022-11-30 21:06:17 UTC"}*/
+
+@import url("../p.typekit.net/p.css");
+
+@font-face {
+font-family:"termina";
+src:url("af/c7d058/00000000000000007735b212/30/l.woff2") format("woff2"),url("af/c7d058/00000000000000007735b212/30/d.woff") format("woff"),url("af/c7d058/00000000000000007735b212/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:100;font-stretch:normal;
+}
+
+@font-face {
+font-family:"termina";
+src:url("af/8fb82c/00000000000000007735b216/30/l.woff2") format("woff2"),url("af/8fb82c/00000000000000007735b216/30/d.woff") format("woff"),url("af/8fb82c/00000000000000007735b216/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:200;font-stretch:normal;
+}
+
+@font-face {
+font-family:"termina";
+src:url("af/3a0b27/00000000000000007735b219/30/l.woff2") format("woff2"),url("af/3a0b27/00000000000000007735b219/30/d.woff") format("woff"),url("af/3a0b27/00000000000000007735b219/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"termina";
+src:url("af/1d76ab/00000000000000007735b21c/30/l.woff2") format("woff2"),url("af/1d76ab/00000000000000007735b21c/30/d.woff") format("woff"),url("af/1d76ab/00000000000000007735b21c/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"termina";
+src:url("af/3e72b6/00000000000000007735b21e/30/l.woff2") format("woff2"),url("af/3e72b6/00000000000000007735b21e/30/d.woff") format("woff"),url("af/3e72b6/00000000000000007735b21e/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"termina";
+src:url("af/275a7d/00000000000000007735b220/30/l.woff2") format("woff2"),url("af/275a7d/00000000000000007735b220/30/d.woff") format("woff"),url("af/275a7d/00000000000000007735b220/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:600;font-stretch:normal;
+}
+
+@font-face {
+font-family:"termina";
+src:url("af/574117/00000000000000007735b222/30/l.woff2") format("woff2"),url("af/574117/00000000000000007735b222/30/d.woff") format("woff"),url("af/574117/00000000000000007735b222/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"termina";
+src:url("af/3046cd/00000000000000007735b224/30/l.woff2") format("woff2"),url("af/3046cd/00000000000000007735b224/30/d.woff") format("woff"),url("af/3046cd/00000000000000007735b224/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:800;font-stretch:normal;
+}
+
+@font-face {
+font-family:"termina";
+src:url("af/8a0f0c/00000000000000007735b226/30/l.woff2") format("woff2"),url("af/8a0f0c/00000000000000007735b226/30/d.woff") format("woff"),url("af/8a0f0c/00000000000000007735b226/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:900;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/e9d090/000000000000000077359417/30/l.woff2") format("woff2"),url("af/e9d090/000000000000000077359417/30/d.woff") format("woff"),url("af/e9d090/000000000000000077359417/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:100;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/c564d6/000000000000000077359409/30/l.woff2") format("woff2"),url("af/c564d6/000000000000000077359409/30/d.woff") format("woff"),url("af/c564d6/000000000000000077359409/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:100;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/cc7214/000000000000000077359410/30/l.woff2") format("woff2"),url("af/cc7214/000000000000000077359410/30/d.woff") format("woff"),url("af/cc7214/000000000000000077359410/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:200;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/b2645b/000000000000000077359432/30/l.woff2") format("woff2"),url("af/b2645b/000000000000000077359432/30/d.woff") format("woff"),url("af/b2645b/000000000000000077359432/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:200;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/c1a3ef/00000000000000007735944b/30/l.woff2") format("woff2"),url("af/c1a3ef/00000000000000007735944b/30/d.woff") format("woff"),url("af/c1a3ef/00000000000000007735944b/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/5c71d0/000000000000000077359430/30/l.woff2") format("woff2"),url("af/5c71d0/000000000000000077359430/30/d.woff") format("woff"),url("af/5c71d0/000000000000000077359430/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/6eb20e/000000000000000077359422/30/l.woff2") format("woff2"),url("af/6eb20e/000000000000000077359422/30/d.woff") format("woff"),url("af/6eb20e/000000000000000077359422/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/89996a/000000000000000077359445/30/l.woff2") format("woff2"),url("af/89996a/000000000000000077359445/30/d.woff") format("woff"),url("af/89996a/000000000000000077359445/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/0626f2/000000000000000077359441/30/l.woff2") format("woff2"),url("af/0626f2/000000000000000077359441/30/d.woff") format("woff"),url("af/0626f2/000000000000000077359441/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/15c371/00000000000000007735944f/30/l.woff2") format("woff2"),url("af/15c371/00000000000000007735944f/30/d.woff") format("woff"),url("af/15c371/00000000000000007735944f/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/fb80cb/000000000000000077359455/30/l.woff2") format("woff2"),url("af/fb80cb/000000000000000077359455/30/d.woff") format("woff"),url("af/fb80cb/000000000000000077359455/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:600;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/f1c6f0/00000000000000007735945d/30/l.woff2") format("woff2"),url("af/f1c6f0/00000000000000007735945d/30/d.woff") format("woff"),url("af/f1c6f0/00000000000000007735945d/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:600;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/e8cd6e/00000000000000007735945f/30/l.woff2") format("woff2"),url("af/e8cd6e/00000000000000007735945f/30/d.woff") format("woff"),url("af/e8cd6e/00000000000000007735945f/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/2c6c03/000000000000000077359463/30/l.woff2") format("woff2"),url("af/2c6c03/000000000000000077359463/30/d.woff") format("woff"),url("af/2c6c03/000000000000000077359463/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/b8a1b4/000000000000000077359467/30/l.woff2") format("woff2"),url("af/b8a1b4/000000000000000077359467/30/d.woff") format("woff"),url("af/b8a1b4/000000000000000077359467/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:800;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-sans";
+src:url("af/53fac9/00000000000000007735946b/30/l.woff2") format("woff2"),url("af/53fac9/00000000000000007735946b/30/d.woff") format("woff"),url("af/53fac9/00000000000000007735946b/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:800;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/ceaf97/000000000000000077359418/30/l.woff2") format("woff2"),url("af/ceaf97/000000000000000077359418/30/d.woff") format("woff"),url("af/ceaf97/000000000000000077359418/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:100;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/5315de/00000000000000007735940b/30/l.woff2") format("woff2"),url("af/5315de/00000000000000007735940b/30/d.woff") format("woff"),url("af/5315de/00000000000000007735940b/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:100;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/88e7b0/00000000000000007735941d/30/l.woff2") format("woff2"),url("af/88e7b0/00000000000000007735941d/30/d.woff") format("woff"),url("af/88e7b0/00000000000000007735941d/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:200;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/2e3bab/000000000000000077359415/30/l.woff2") format("woff2"),url("af/2e3bab/000000000000000077359415/30/d.woff") format("woff"),url("af/2e3bab/000000000000000077359415/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:200;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/e088e1/00000000000000007735941e/30/l.woff2") format("woff2"),url("af/e088e1/00000000000000007735941e/30/d.woff") format("woff"),url("af/e088e1/00000000000000007735941e/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/825eac/00000000000000007735941a/30/l.woff2") format("woff2"),url("af/825eac/00000000000000007735941a/30/d.woff") format("woff"),url("af/825eac/00000000000000007735941a/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/810879/000000000000000077359444/30/l.woff2") format("woff2"),url("af/810879/000000000000000077359444/30/d.woff") format("woff"),url("af/810879/000000000000000077359444/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/f110d6/000000000000000077359459/30/l.woff2") format("woff2"),url("af/f110d6/000000000000000077359459/30/d.woff") format("woff"),url("af/f110d6/000000000000000077359459/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/34f4cb/000000000000000077359453/30/l.woff2") format("woff2"),url("af/34f4cb/000000000000000077359453/30/d.woff") format("woff"),url("af/34f4cb/000000000000000077359453/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/ca8844/000000000000000077359457/30/l.woff2") format("woff2"),url("af/ca8844/000000000000000077359457/30/d.woff") format("woff"),url("af/ca8844/000000000000000077359457/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/388e56/00000000000000007735945c/30/l.woff2") format("woff2"),url("af/388e56/00000000000000007735945c/30/d.woff") format("woff"),url("af/388e56/00000000000000007735945c/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:600;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/49940c/000000000000000077359461/30/l.woff2") format("woff2"),url("af/49940c/000000000000000077359461/30/d.woff") format("woff"),url("af/49940c/000000000000000077359461/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:600;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/f9d07a/000000000000000077359464/30/l.woff2") format("woff2"),url("af/f9d07a/000000000000000077359464/30/d.woff") format("woff"),url("af/f9d07a/000000000000000077359464/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/9e8741/000000000000000077359469/30/l.woff2") format("woff2"),url("af/9e8741/000000000000000077359469/30/d.woff") format("woff"),url("af/9e8741/000000000000000077359469/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/a94bcf/00000000000000007735946c/30/l.woff2") format("woff2"),url("af/a94bcf/00000000000000007735946c/30/d.woff") format("woff"),url("af/a94bcf/00000000000000007735946c/30/a") format("opentype");
+font-display:auto;font-style:italic;font-weight:800;font-stretch:normal;
+}
+
+@font-face {
+font-family:"ibm-plex-serif";
+src:url("af/412647/00000000000000007735946d/30/l.woff2") format("woff2"),url("af/412647/00000000000000007735946d/30/d.woff") format("woff"),url("af/412647/00000000000000007735946d/30/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:800;font-stretch:normal;
+}
+
+.tk-termina { font-family: "termina",sans-serif; }
+.tk-ibm-plex-sans { font-family: "ibm-plex-sans",sans-serif; }
+.tk-ibm-plex-serif { font-family: "ibm-plex-serif",sans-serif; }
